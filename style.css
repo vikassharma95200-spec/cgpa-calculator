@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+:root{--navy:#172554;--blue:#3759d7;--muted:#64748b;--line:#e5eaf3;--bg:#f4f7fc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#172033;font-family:'DM Sans',Arial,sans-serif;min-height:100vh;padding:42px 18px}
+.container{max-width:850px;margin:auto}
+header{text-align:center;margin-bottom:28px}
+.logo{width:54px;height:54px;margin:0 auto 14px;border-radius:17px;background:#e6ecff;display:grid;place-items:center;font-size:27px}
+.eyebrow{font-size:11px;letter-spacing:2px;font-weight:700;color:var(--blue);margin:0 0 8px}
+h1,h2,h3{font-family:Manrope,'DM Sans',sans-serif}
+h1{font-size:clamp(30px,5vw,42px);margin:0;color:var(--navy);letter-spacing:-1.5px}
+.subtitle{color:var(--muted);margin:10px 0 0}
+.card,.info{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 10px 30px rgba(31,50,100,.045)}
+.section-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}
+h2{font-size:19px;margin:0 0 5px;color:var(--navy)}
+.section-heading p,.hint{margin:0;color:var(--muted);font-size:13px}
+button{font:600 14px 'DM Sans',sans-serif;cursor:pointer;border:0;border-radius:11px;padding:12px 16px}
+.secondary{background:#eef2ff;color:#2948bb;white-space:nowrap}
+.primary{background:var(--blue);color:white;min-width:170px;box-shadow:0 5px 12px #3759d733}
+.primary:hover{background:#2948bb}
+.text-button{background:transparent;color:var(--muted)}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:470px}
+th{text-align:left;color:#7b879c;font-size:11px;text-transform:uppercase;letter-spacing:.8px;font-weight:700;padding:0 10px 12px}
+td{border-top:1px solid var(--line);padding:12px 10px}
+.semester-name{font-weight:600;color:#34415c}
+input{width:100%;max-width:150px;border:1px solid #dce3ef;border-radius:9px;padding:11px 12px;font:500 14px 'DM Sans',sans-serif;color:#172033;outline:none}
+input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #3759d71a}
+.remove{background:#fff0f0;color:#c24141;padding:9px 11px}
+.actions{display:flex;align-items:center;gap:12px;margin-top:22px}
+.hint{margin-top:15px}
+.error{color:#c24141;font-size:13px;min-height:18px;margin:10px 0 0}
+.result-card{margin-top:18px;border-radius:20px;padding:25px 30px;background:linear-gradient(120deg,#1c2f70,#3759d7);color:white;display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:0 14px 28px #253d9130}
+.result-label{font-size:11px;letter-spacing:1.7px;font-weight:700;color:#c8d4ff;margin:0}
+.result-number{font:800 54px Manrope,sans-serif;line-height:1.25;margin:5px 0}
+.result-caption{margin:0;color:#d9e1ff;font-size:13px}
+.result-side{display:flex;gap:26px;text-align:center}
+.result-side span{display:block;font:700 23px Manrope,sans-serif}
+.result-side small{display:block;color:#c8d4ff;font-size:11px;margin-top:4px}
+.info{margin-top:18px}
+h3{font-size:16px;margin:0 0 10px;color:var(--navy)}
+.info p{font-size:13px;line-height:1.65;color:var(--muted);margin:7px 0}
+.info strong{color:#334a9a}
+footer{text-align:center;color:#94a0b4;font-size:12px;padding:24px 0 5px}
+@media(max-width:600px){body{padding:28px 13px}.card,.info{padding:18px}.section-heading{align-items:flex-start;flex-direction:column}.result-card{align-items:flex-start;flex-direction:column}.result-side{width:100%;justify-content:flex-start}.result-number{font-size:48px}.actions{flex-wrap:wrap}.primary{flex:1}}
